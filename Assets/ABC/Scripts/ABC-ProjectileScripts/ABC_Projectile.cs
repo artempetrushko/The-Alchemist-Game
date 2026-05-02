@@ -1300,7 +1300,7 @@ public class ABC_Projectile : MonoBehaviour {
 
 
         // reset any previous movements and collisions
-        meRigidbody.velocity = Vector3.zero;
+        meRigidbody.linearVelocity = Vector3.zero;
         meRigidbody.angularVelocity = Vector3.zero;
 
         // reset gravity

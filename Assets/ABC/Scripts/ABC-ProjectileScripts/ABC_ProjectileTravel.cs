@@ -214,7 +214,7 @@ public class ABC_ProjectileTravel : MonoBehaviour {
 
         //stop travel immediately if set too
         if (this.travelDurationStopSuddenly)
-            meRigidbody.velocity = Vector3.zero;
+            meRigidbody.linearVelocity = Vector3.zero;
     }
 
 
@@ -230,7 +230,7 @@ public class ABC_ProjectileTravel : MonoBehaviour {
 
         //stop travel immediately if set too
         if (this.travelDurationStopSuddenly || OverrideTravelStop == true)
-            meRigidbody.velocity = Vector3.zero;
+            meRigidbody.linearVelocity = Vector3.zero;
     }
 
     /// <summary>
@@ -358,14 +358,14 @@ public class ABC_ProjectileTravel : MonoBehaviour {
 
         //If in hit stop then slow movement right down
         if (meABCProjectile != null && meABCProjectile.ability.hitStopCurrentlyActive == true) {
-            meRigidbody.velocity = transform.forward * 0.3f;
+            meRigidbody.linearVelocity = transform.forward * 0.3f;
             return;
         }
 
 
         // move out from caster:
         if (this.travelPhysics.ToUpper() == "VELOCITY")
-            meRigidbody.velocity = transform.forward * this.travelSpeed;
+            meRigidbody.linearVelocity = transform.forward * this.travelSpeed;
 
         if (this.travelPhysics.ToUpper() == "FORCE")
             meRigidbody.AddForce(transform.forward * this.travelSpeed);
@@ -403,7 +403,7 @@ public class ABC_ProjectileTravel : MonoBehaviour {
         if (Vector3.Distance(meTransform.position, this.destination) < 0.4 && this.continuouslyTurnToDestination == true) {
 
             // we have reached target already unless they suddenly move very fast out of distance then we need to stay at target (MMO RPG style)
-            meRigidbody.velocity = Vector3.zero;
+            meRigidbody.linearVelocity = Vector3.zero;
             meTransform.position = this.destination;
 
             // If we are in boomerange mode and we have reached back to originator then we can destroy now 
@@ -484,7 +484,7 @@ public class ABC_ProjectileTravel : MonoBehaviour {
         Invoke("EnableSeekTarget", this.seekTargetDelay + this.travelDelay);
 
         // stop any previous velocity 
-        GetComponent<Rigidbody>().velocity = Vector3.zero;
+        GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
 
 
     }
@@ -523,7 +523,7 @@ public class ABC_ProjectileTravel : MonoBehaviour {
     private void OnDisable() {
 
         // stop any previous velocity 
-        GetComponent<Rigidbody>().velocity = Vector3.zero;
+        GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
 
         // stop any invokes/coroutines
         CancelInvoke();

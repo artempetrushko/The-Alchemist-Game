@@ -2694,7 +2694,7 @@ public class ABC_IEntityBase {
     public virtual void StopVelocity() {
 
         if (this.rigidBody != null) {
-            this.rigidBody.velocity = new Vector3(0, 0, 0);
+            this.rigidBody.linearVelocity = new Vector3(0, 0, 0);
 
         }
 

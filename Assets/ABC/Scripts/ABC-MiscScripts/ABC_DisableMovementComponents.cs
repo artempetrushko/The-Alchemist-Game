@@ -129,8 +129,8 @@ public class ABC_DisableMovementComponents : MonoBehaviour {
 
         //If a rigidbody exists then stop velocity except gravity 
         if (this.meRigidbody != null) {
-            this.meRigidbody.velocity = new Vector3(0f, this.meRigidbody.velocity.y, 0f);
-            this.meRigidbody.angularVelocity = new Vector3(0f, this.meRigidbody.velocity.y, 0f);
+            this.meRigidbody.linearVelocity = new Vector3(0f, this.meRigidbody.linearVelocity.y, 0f);
+            this.meRigidbody.angularVelocity = new Vector3(0f, this.meRigidbody.linearVelocity.y, 0f);
         }
 
     }

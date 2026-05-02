@@ -23,6 +23,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6576216975477419666}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -33,7 +34,6 @@ Transform:
   - {fileID: 365284038560852008}
   - {fileID: 1826099474580767276}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6745560375393430974
 GameObject:
@@ -75,13 +75,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6745560375393430974}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 401702286984402680}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &9088810948923066432
 MonoBehaviour:
@@ -372,13 +372,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7580190915313498844}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 401702286984402680}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2441872242566844162
 MonoBehaviour:
@@ -428,6 +428,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 3
     m_TransformParent: {fileID: 401702286984402680}
     m_Modifications:
     - target: {fileID: 77845099600668395, guid: 656369e5491e06c47996ab2403b33b2e,
@@ -4727,6 +4728,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 656369e5491e06c47996ab2403b33b2e, type: 3}
 --- !u!114 &321571163822056701 stripped
 MonoBehaviour:
@@ -4907,6 +4911,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 3
     m_TransformParent: {fileID: 401702286984402680}
     m_Modifications:
     - target: {fileID: 1671272262942170330, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
@@ -4972,22 +4977,22 @@ PrefabInstance:
     - target: {fileID: 2604970986213580194, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[77].m_ActionName
-      value: Player/Select Left Hand Weapon[/Keyboard/1,/DualSenseGamepadHID/dpad/up]
+      value: 'Player/Select Left Hand Weapon[/Keyboard/1,/DualSenseGamepadHID/dpad/up]'
       objectReference: {fileID: 0}
     - target: {fileID: 2604970986213580194, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[78].m_ActionName
-      value: Player/Select Right Hand Weapon[/Keyboard/2,/DualSenseGamepadHID/dpad/down]
+      value: 'Player/Select Right Hand Weapon[/Keyboard/2,/DualSenseGamepadHID/dpad/down]'
       objectReference: {fileID: 0}
     - target: {fileID: 2604970986213580194, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[79].m_ActionName
-      value: Death Screen/Return To Hub[/Keyboard/space]
+      value: 'Death Screen/Return To Hub[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 2604970986213580194, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[80].m_ActionName
-      value: Death Screen/Exit To Main Menu[/Keyboard/r]
+      value: 'Death Screen/Exit To Main Menu[/Keyboard/r]'
       objectReference: {fileID: 0}
     - target: {fileID: 2604970986213580194, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
@@ -5986,117 +5991,117 @@ PrefabInstance:
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[12].m_ActionName
-      value: UI (Inventory)/Press Item Cell[/Keyboard/e]
+      value: 'UI (Inventory)/Press Item Cell[/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[13].m_ActionName
-      value: UI (Inventory)/Start Moving Item Cell[/Keyboard/space]
+      value: 'UI (Inventory)/Start Moving Item Cell[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[14].m_ActionName
-      value: UI (Items Container)/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]
+      value: 'UI (Items Container)/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[15].m_ActionName
-      value: UI (Items Container)/Take[/Keyboard/e]
+      value: 'UI (Items Container)/Take[/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[16].m_ActionName
-      value: UI (Items Container)/Take All[/Keyboard/r]
+      value: 'UI (Items Container)/Take All[/Keyboard/r]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[17].m_ActionName
-      value: UI (Items Container)/Close Container[/Keyboard/escape]
+      value: 'UI (Items Container)/Close Container[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[18].m_ActionName
-      value: UI (Item Cell Actions Menu)/Quit Item Cell Actions Menu[/Keyboard/escape]
+      value: 'UI (Item Cell Actions Menu)/Quit Item Cell Actions Menu[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[19].m_ActionName
-      value: UI (Item Cell Actions Menu)/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]
+      value: 'UI (Item Cell Actions Menu)/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[20].m_ActionName
-      value: UI (Item Cell Actions Menu)/Press[/Keyboard/e,/Keyboard/space]
+      value: 'UI (Item Cell Actions Menu)/Press[/Keyboard/e,/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[21].m_ActionName
-      value: UI (Item Cell Moving)/Move Cell[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]
+      value: 'UI (Item Cell Moving)/Move Cell[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[22].m_ActionName
-      value: UI (Item Cell Moving)/Put Cell Down[/Keyboard/space]
+      value: 'UI (Item Cell Moving)/Put Cell Down[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[23].m_ActionName
-      value: UI (Choose Items Count Panel)/Split Items Up[/Keyboard/end,/Keyboard/space]
+      value: 'UI (Choose Items Count Panel)/Split Items Up[/Keyboard/end,/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[24].m_ActionName
-      value: UI (Choose Items Count Panel)/Change Items Count[/Keyboard/a,/Keyboard/d]
+      value: 'UI (Choose Items Count Panel)/Change Items Count[/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[25].m_ActionName
-      value: UI (Choose Items Count Panel)/Close Panel[/Keyboard/escape]
+      value: 'UI (Choose Items Count Panel)/Close Panel[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[26].m_ActionName
-      value: UI (Craft Section (Recipes))/Close Section[/Keyboard/escape,/Keyboard/j]
+      value: 'UI (Craft Section (Recipes))/Close Section[/Keyboard/escape,/Keyboard/j]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[27].m_ActionName
-      value: UI (Craft Section (Recipes))/Navigate[/Keyboard/w,/Keyboard/s]
+      value: 'UI (Craft Section (Recipes))/Navigate[/Keyboard/w,/Keyboard/s]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[28].m_ActionName
-      value: UI (Craft Section (Recipes))/Select[/Keyboard/space]
+      value: 'UI (Craft Section (Recipes))/Select[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[29].m_ActionName
-      value: Player/Open Craft Section[/Keyboard/j]
+      value: 'Player/Open Craft Section[/Keyboard/j]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[30].m_ActionName
-      value: Player Menu (Inventory)/Navigate Player Menu[/Keyboard/q,/Keyboard/e]
+      value: 'Player Menu (Inventory)/Navigate Player Menu[/Keyboard/q,/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[31].m_ActionName
-      value: Player Menu (Craft Section (Recipes))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]
+      value: 'Player Menu (Craft Section (Recipes))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[32].m_ActionName
-      value: Player Menu (Settings)/Navigate Player Menu[/Keyboard/q,/Keyboard/e]
+      value: 'Player Menu (Settings)/Navigate Player Menu[/Keyboard/q,/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[33].m_ActionName
-      value: Player Menu (Alchemistry Section (Recipes))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]
+      value: 'Player Menu (Alchemistry Section (Recipes))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[34].m_ActionName
-      value: Player/Open Settings[/Keyboard/escape]
+      value: 'Player/Open Settings[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
@@ -6106,222 +6111,222 @@ PrefabInstance:
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[36].m_ActionName
-      value: Player Menu (Alchemistry Section (Recipes))/Close Section[/Keyboard/escape,/Keyboard/tab,/Keyboard/j]
+      value: 'Player Menu (Alchemistry Section (Recipes))/Close Section[/Keyboard/escape,/Keyboard/tab,/Keyboard/j]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[37].m_ActionName
-      value: Player Menu (Settings)/Close Settings[/Keyboard/escape]
+      value: 'Player Menu (Settings)/Close Settings[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[38].m_ActionName
-      value: Player/Reload[/Keyboard/r]
+      value: 'Player/Reload[/Keyboard/r]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[39].m_ActionName
-      value: Player/Change Quick Access Cell[/Keyboard/leftArrow,/Keyboard/rightArrow]
+      value: 'Player/Change Quick Access Cell[/Keyboard/leftArrow,/Keyboard/rightArrow]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[40].m_ActionName
-      value: Player/Select First Quick Access Cell[/Keyboard/1]
+      value: 'Player/Select First Quick Access Cell[/Keyboard/1]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[41].m_ActionName
-      value: Player/Select Second Quick Access Cell[/Keyboard/2]
+      value: 'Player/Select Second Quick Access Cell[/Keyboard/2]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[42].m_ActionName
-      value: Player/Select Third Quick Access Cell[/Keyboard/3]
+      value: 'Player/Select Third Quick Access Cell[/Keyboard/3]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[43].m_ActionName
-      value: Player/Select Fourth Quick Access Cell[/Keyboard/4]
+      value: 'Player/Select Fourth Quick Access Cell[/Keyboard/4]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[44].m_ActionName
-      value: Player/Select Fifth Quick Access Cell[/Keyboard/5]
+      value: 'Player/Select Fifth Quick Access Cell[/Keyboard/5]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[45].m_ActionName
-      value: Player/Select Sixth Quick Access Cell[/Keyboard/6]
+      value: 'Player/Select Sixth Quick Access Cell[/Keyboard/6]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[46].m_ActionName
-      value: Player Menu (Craft Section (Energy Cells))/Close Section[/Keyboard/escape,/Keyboard/tab,/Keyboard/j]
+      value: 'Player Menu (Craft Section (Energy Cells))/Close Section[/Keyboard/escape,/Keyboard/tab,/Keyboard/j]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[47].m_ActionName
-      value: Player Menu (Craft Section (Energy Cells))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]
+      value: 'Player Menu (Craft Section (Energy Cells))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[48].m_ActionName
-      value: Player Menu (Craft Section (Energy Cells))/Select[/Keyboard/space]
+      value: 'Player Menu (Craft Section (Energy Cells))/Select[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[49].m_ActionName
-      value: Player Menu (Craft Section (Energy Cells))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]
+      value: 'Player Menu (Craft Section (Energy Cells))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[50].m_ActionName
-      value: Player Menu (Craft Section (Energy Cells))/Go To Crafting Item Template[/Keyboard/g]
+      value: 'Player Menu (Craft Section (Energy Cells))/Go To Crafting Item Template[/Keyboard/g]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[51].m_ActionName
-      value: Player Menu (Craft Section (Energy Cells))/Create Item[/Keyboard/f]
+      value: 'Player Menu (Craft Section (Energy Cells))/Create Item[/Keyboard/f]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[52].m_ActionName
-      value: Player Menu (Craft Section (Crafting Item Template))/Return To Energy
-        Cells[/Keyboard/escape]
+      value: 'Player Menu (Craft Section (Crafting Item Template))/Return To Energy
+        Cells[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[53].m_ActionName
-      value: Player Menu (Craft Section (Crafting Item Template))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]
+      value: 'Player Menu (Craft Section (Crafting Item Template))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[54].m_ActionName
-      value: Player Menu (Craft Section (Crafting Item Template))/Select[/Keyboard/space]
+      value: 'Player Menu (Craft Section (Crafting Item Template))/Select[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[55].m_ActionName
-      value: Player Menu (Craft Section (Crafting Item Template))/Create Item[/Keyboard/f]
+      value: 'Player Menu (Craft Section (Crafting Item Template))/Create Item[/Keyboard/f]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[56].m_ActionName
-      value: Player Menu (Craft Section (Crafting Item Template))/Return Item To
-        Inventory[/Keyboard/r]
+      value: 'Player Menu (Craft Section (Crafting Item Template))/Return Item To
+        Inventory[/Keyboard/r]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[57].m_ActionName
-      value: Player Menu (Craft Section (Inventory))/Close Section[/Keyboard/escape,/Keyboard/tab,/Keyboard/j]
+      value: 'Player Menu (Craft Section (Inventory))/Close Section[/Keyboard/escape,/Keyboard/tab,/Keyboard/j]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[58].m_ActionName
-      value: Player Menu (Craft Section (Inventory))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]
+      value: 'Player Menu (Craft Section (Inventory))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[59].m_ActionName
-      value: Player Menu (Craft Section (Inventory))/Select[/Keyboard/space]
+      value: 'Player Menu (Craft Section (Inventory))/Select[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[60].m_ActionName
-      value: Player Menu (Craft Section (Inventory))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]
+      value: 'Player Menu (Craft Section (Inventory))/Navigate Player Menu[/Keyboard/q,/Keyboard/e]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[61].m_ActionName
-      value: Player Menu (Craft Section (Inventory (Ingredient Selection)))/Return
-        To Item Creation Subsection[/Keyboard/escape]
+      value: 'Player Menu (Craft Section (Inventory (Ingredient Selection)))/Return
+        To Item Creation Subsection[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[62].m_ActionName
-      value: Player Menu (Craft Section (Inventory (Ingredient Selection)))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]
+      value: 'Player Menu (Craft Section (Inventory (Ingredient Selection)))/Navigate[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[63].m_ActionName
-      value: Player Menu (Craft Section (Inventory (Ingredient Selection)))/Select[/Keyboard/space]
+      value: 'Player Menu (Craft Section (Inventory (Ingredient Selection)))/Select[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[64].m_ActionName
-      value: Player Menu (Choose Items Count Panel)/Confirm All[/Keyboard/q]
+      value: 'Player Menu (Choose Items Count Panel)/Confirm All[/Keyboard/q]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[65].m_ActionName
-      value: Player Menu (Craft Section (Inventory))/Change Items Category[/Keyboard/1,/Keyboard/3]
+      value: 'Player Menu (Craft Section (Inventory))/Change Items Category[/Keyboard/1,/Keyboard/3]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[66].m_ActionName
-      value: Player Menu (Craft Section (Recipes))/Change Inventory Items Category[/Keyboard/1,/Keyboard/3]
+      value: 'Player Menu (Craft Section (Recipes))/Change Inventory Items Category[/Keyboard/1,/Keyboard/3]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[67].m_ActionName
-      value: Player Menu (Craft Section (Energy Cells))/Change Inventory Items Category[/Keyboard/1,/Keyboard/3]
+      value: 'Player Menu (Craft Section (Energy Cells))/Change Inventory Items Category[/Keyboard/1,/Keyboard/3]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[68].m_ActionName
-      value: Player Menu (Inventory (Items Concatination))/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]
+      value: 'Player Menu (Inventory (Items Concatination))/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[69].m_ActionName
-      value: Player Menu (Inventory (Items Concatination))/Select Cell[/Keyboard/space]
+      value: 'Player Menu (Inventory (Items Concatination))/Select Cell[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[70].m_ActionName
-      value: Player Menu (Inventory (Items Concatination))/Finish Cell Selection[/Keyboard/escape]
+      value: 'Player Menu (Inventory (Items Concatination))/Finish Cell Selection[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[71].m_ActionName
-      value: Player Menu (Inventory (Weapon Equipping))/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]
+      value: 'Player Menu (Inventory (Weapon Equipping))/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[72].m_ActionName
-      value: Player Menu (Inventory (Weapon Equipping))/Select Cell[/Keyboard/space]
+      value: 'Player Menu (Inventory (Weapon Equipping))/Select Cell[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[73].m_ActionName
-      value: Player Menu (Inventory (Weapon Equipping))/Finish Cell Selection[/Keyboard/escape]
+      value: 'Player Menu (Inventory (Weapon Equipping))/Finish Cell Selection[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[74].m_ActionName
-      value: Player Menu (Inventory (Quick Access Cell Binding))/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]
+      value: 'Player Menu (Inventory (Quick Access Cell Binding))/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[75].m_ActionName
-      value: Player Menu (Inventory (Quick Access Cell Binding))/Bind Cell[/Keyboard/space]
+      value: 'Player Menu (Inventory (Quick Access Cell Binding))/Bind Cell[/Keyboard/space]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[76].m_ActionName
-      value: Player Menu (Inventory (Quick Access Cell Binding))/Finish Cell Binding[/Keyboard/escape]
+      value: 'Player Menu (Inventory (Quick Access Cell Binding))/Finish Cell Binding[/Keyboard/escape]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[77].m_ActionName
-      value: Player Menu (Craft Section (Crafting Item Template))/Change Inventory
-        Items Category[/Keyboard/1,/Keyboard/3]
+      value: 'Player Menu (Craft Section (Crafting Item Template))/Change Inventory
+        Items Category[/Keyboard/1,/Keyboard/3]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
       propertyPath: m_ActionEvents.Array.data[78].m_ActionName
-      value: Player Menu (Craft Section (Inventory (Item Selection)))/Change Inventory
-        Items Category[/Keyboard/1,/Keyboard/3]
+      value: 'Player Menu (Craft Section (Inventory (Item Selection)))/Change Inventory
+        Items Category[/Keyboard/1,/Keyboard/3]'
       objectReference: {fileID: 0}
     - target: {fileID: 8680682626825181152, guid: 830a994e5cef7d24a8bd9ad0b04c500d,
         type: 3}
@@ -9668,6 +9673,9 @@ PrefabInstance:
       value: 24.04.2023 15:17:50
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 830a994e5cef7d24a8bd9ad0b04c500d, type: 3}
 --- !u!4 &365284038560852008 stripped
 Transform:
@@ -9684,7 +9692,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448162723428957
@@ -9696,7 +9704,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448162803471284
@@ -9708,7 +9716,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448162918321631
@@ -9720,7 +9728,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448163128856989
@@ -9732,7 +9740,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448163662439973
@@ -9744,7 +9752,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448164200856347
@@ -9756,7 +9764,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448164499913340
@@ -9768,7 +9776,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!114 &4894448164579918931
@@ -9780,6 +9788,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 062c060c13ab0824d9f4efa2c9ee1f67, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: 

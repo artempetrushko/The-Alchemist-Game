@@ -5645,7 +5645,7 @@ public class ABC_Ability {
 
         if (AbilityObj.GetComponent<Rigidbody>() != null) {
             // stop any moving
-            AbilityObj.GetComponent<Rigidbody>().velocity = Vector3.zero;
+            AbilityObj.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
             AbilityObj.GetComponent<Rigidbody>().angularVelocity = Vector3.zero;
 
             // disable gravity 
@@ -8924,7 +8924,7 @@ public class ABC_Ability {
         // reset rigidbody 
         Rigidbody abilityRigidBody = retVal.GetComponent<Rigidbody>();
         abilityRigidBody.useGravity = false;
-        abilityRigidBody.drag = this.travelDrag;
+        abilityRigidBody.linearDamping = this.travelDrag;
         abilityRigidBody.mass = this.mass;
         abilityRigidBody.isKinematic = this.isKinematic;
 
