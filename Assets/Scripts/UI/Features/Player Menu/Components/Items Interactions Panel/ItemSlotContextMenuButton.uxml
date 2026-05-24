@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/UI/Player%20Menu/Items%20Interactions%20Panel/ItemSlotContextMenuButton.uss?fileID=7433441132597879392&amp;guid=0365cf78952ab6e4ea462ade6d793c2a&amp;type=3#ItemSlotContextMenuButton"/>
+    <ui:Image source="project://database/Assets/Assets%20from%20Asset%20Store/ProceduralUIImage/Demo/Icons/checkmark.png?fileID=21300000&amp;guid=4a5934b590c8f06498d1bda2d5a53a2a&amp;type=3#checkmark" style="aspect-ratio: 1; height: 100%;"/>
+    <ui:Label text="Выбрать" style="height: 100%; font-size: 18px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P.ttf?fileID=12800000&amp;guid=41a27d3907527a74e905065a779a68d3&amp;type=3#PressStart2P&quot;); color: rgb(255, 255, 255); -unity-text-align: middle-left; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 25px; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"/>
+</ui:UXML>

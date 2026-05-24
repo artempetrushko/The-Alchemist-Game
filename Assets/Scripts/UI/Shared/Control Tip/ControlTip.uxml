@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/UI/Control%20Tips/ControlTip.uss?fileID=7433441132597879392&amp;guid=6c54bbe624a06e44e970927f2b49115b&amp;type=3#ControlTip"/>
+    <ui:VisualElement name="VisualElement" class="control-tip">
+        <ui:VisualElement style="flex-grow: initial; width: 45px; height: 100%; flex-shrink: initial; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0); border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px;">
+            <ui:Label text="Q" style="flex-grow: 1; -unity-text-align: middle-center; font-size: 29px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P.ttf?fileID=12800000&amp;guid=41a27d3907527a74e905065a779a68d3&amp;type=3#PressStart2P&quot;); margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 4px; padding-right: 0; padding-bottom: 0; padding-left: 4px;"/>
+        </ui:VisualElement>
+        <ui:Image style="height: 100%; width: 45px; flex-shrink: initial; display: none;"/>
+        <ui:Label text="Выбрать предмет" style="height: 100%; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 15px; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; -unity-text-align: middle-left; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P.ttf?fileID=12800000&amp;guid=41a27d3907527a74e905065a779a68d3&amp;type=3#PressStart2P&quot;);"/>
+    </ui:VisualElement>
+</ui:UXML>

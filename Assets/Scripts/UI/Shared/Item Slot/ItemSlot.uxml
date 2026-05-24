@@ -1,0 +1,15 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="item-slot" style="flex-grow: initial; width: 120px; height: 120px; flex-shrink: initial; background-image: url(&quot;project://database/Assets/Images/UI/Item%20Cell%20Parts/Cell%20Background.png?fileID=21300000&amp;guid=dd49da34d3d6c2b42b12ba3079fed5e1&amp;type=3#Cell Background&quot;); -unity-slice-type: sliced; -unity-background-scale-mode: stretch-to-fill; -unity-slice-scale: 0.2px;">
+        <ui:Image name="item-slot__item-icon"/>
+        <ui:ProgressBar value="22" title="" name="item-slot__endurance-bar"/>
+        <ui:Label text="x3" name="item-slot__items-counter" data-source-type="" style="right: 3px; bottom: 3px; flex-grow: initial; flex-shrink: initial; flex-basis: initial;"/>
+        <ui:VisualElement name="item-slot__energy-section" style="flex-grow: 1;">
+            <ui:Image name="item-slot__energy-icon"/>
+            <ui:Label text="Label" name="item-slot__energy-counter"/>
+        </ui:VisualElement>
+        <ui:Button text="x" name="item-slot__clear-button"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="item-slot__items-counter_crafting" style="flex-grow: initial; width: 120px; height: 35px; flex-shrink: initial;">
+        <ui:Label text="Label" name="item-slot__items-counter_crafting-text"/>
+    </ui:VisualElement>
+</ui:UXML>

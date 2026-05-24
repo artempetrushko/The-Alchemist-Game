@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using Assets.Scripts.Controls;
+using UnityEngine;
 
 namespace Controls
 {
@@ -7,12 +8,12 @@ namespace Controls
     {
         [SerializeField] private string _gamepadSchemeName;
         [SerializeField] private string _keyboardMouseSchemeName;
-        [SerializeField] private PlayerInputActionMap _defaultActionMap;
         [SerializeField] private GamepadButtonConfig[] _gamepadButtonConfigs;
+        [SerializeField] private InputActionMapTipsConfig[] _inputActionMapTipsConfigs;
 
         public string GamepadSchemeName => _gamepadSchemeName;
         public string KeyboardMouseSchemeName => _keyboardMouseSchemeName;
-        public PlayerInputActionMap DefaultActionMap => _defaultActionMap;
         public GamepadButtonConfig[] GamepadButtonConfigs => _gamepadButtonConfigs;
+        public InputActionMapTipsConfig[] InputActionMapTipsConfigs => _inputActionMapTipsConfigs;
     }
 }

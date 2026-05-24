@@ -1,0 +1,28 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="player-menu__item-slot" src="project://database/Assets/Scripts/UI/Item%20Slot/ItemSlotComponent.uxml?fileID=9197481963319205126&amp;guid=d75928d769709dc42a3be570406d92b8&amp;type=3#ItemSlotComponent"/>
+    <ui:VisualElement name="hud" style="flex-grow: 1; position: absolute; top: 0; left: 0; bottom: 0; right: 0; display: none;">
+        <ui:Label text="Подземелья" name="hud__location-title" style="top: 28px; height: 75px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P.ttf?fileID=12800000&amp;guid=41a27d3907527a74e905065a779a68d3&amp;type=3#PressStart2P&quot;); font-size: 75px; color: rgb(255, 255, 255); -unity-text-align: middle-center; letter-spacing: 5px; display: flex;"/>
+        <ui:VisualElement name="health-counter" style="flex-grow: initial; left: 70px; bottom: 35px; width: 200px; height: 160px; flex-shrink: initial; top: auto; position: absolute; flex-basis: auto; align-items: center;">
+            <ui:Image name="health-counter__flask" source="project://database/Assets/Images/UI/Health%20Bar/Health%20Bar%20(High%20Level%20State).png?fileID=21300000&amp;guid=1f6e56df242ad5b4b80894da49dcdb92&amp;type=3#Health Bar (High Level State)" style="width: 97px; height: 124px; position: relative;">
+                <ui:Image name="health-counter__flask-inner-area" source="project://database/Assets/Images/UI/Health%20Bar/Heatlh%20Bar%20Filling%20Area%20(High%20Level%20State).png?fileID=21300000&amp;guid=81d6478ffe329a7469da1a283237893c&amp;type=3#Heatlh Bar Filling Area (High Level State)" scale-mode="ScaleToFit" style="height: 105px; width: 82px; position: absolute; top: 9px; left: 8px; -unity-slice-top: 0;"/>
+            </ui:Image>
+            <ui:Label text="45/100" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P.ttf?fileID=12800000&amp;guid=41a27d3907527a74e905065a779a68d3&amp;type=3#PressStart2P&quot;); color: rgb(227, 210, 198); font-size: 22px; -unity-text-align: upper-center;"/>
+        </ui:VisualElement>
+        <ui:ListView name="item-picking-messages-section" style="position: absolute; bottom: 45px; right: 35px;"/>
+        <ui:VisualElement name="item-picking-message" style="flex-grow: initial; flex-direction: row; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PressStart2P.ttf?fileID=12800000&amp;guid=41a27d3907527a74e905065a779a68d3&amp;type=3#PressStart2P&quot;); height: 40px; flex-shrink: 1; width: auto;">
+            <ui:Label text="+15" name="item-picking-message__counter" style="color: rgb(227, 210, 198); font-size: 20px; justify-content: flex-start; -unity-text-align: middle-right;"/>
+            <ui:Image name="item-picking-message__icon" style="aspect-ratio: 1;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="player-menu" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Images/UI/Player%20Menu%20Background.jpg?fileID=21300000&amp;guid=566e42b53d0f12f4893c3a31eb0a49ce&amp;type=3#Player Menu Background&quot;); display: flex; flex-shrink: 1;">
+        <ui:VisualElement name="player-menu__navigation-bar" style="flex-grow: initial; height: 150px; background-color: rgba(0, 0, 0, 0); flex-shrink: initial; flex-basis: auto;"/>
+        <ui:VisualElement name="player-menu__content" style="flex-grow: 1;">
+            <ui:VisualElement name="player-menu__inventory" style="flex-grow: 1; flex-shrink: 1;">
+                <ui:Instance template="player-menu__item-slot" name="player-menu__item-slot" style="height: 120px; width: 120px;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="player-menu__craft-section" enabled="true" style="flex-grow: 1; display: none;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="player-menu__navigation-tips-section" style="flex-grow: initial; height: 60px; flex-shrink: initial;"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="modals-section" style="flex-grow: 1; position: absolute; height: auto; flex-direction: column; top: 0; left: 0; bottom: 0; right: 0; display: none;"/>
+</ui:UXML>

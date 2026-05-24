@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="ControlTip" src="project://database/Assets/Scripts/UI/Control%20Tips/ControlTip.uxml?fileID=9197481963319205126&amp;guid=984595fe400984a4a8f7c4b481a361dd&amp;type=3#ControlTip"/>
+    <Style src="project://database/Assets/Scripts/UI/Action%20Button/ActionButton.uss?fileID=7433441132597879392&amp;guid=8058095f2a2e97a488b147baa28e9cc7&amp;type=3#ActionButton"/>
+    <ui:Instance template="ControlTip"/>
+</ui:UXML>

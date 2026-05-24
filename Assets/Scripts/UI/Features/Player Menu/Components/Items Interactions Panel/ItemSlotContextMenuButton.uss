@@ -1,0 +1,5 @@
+:root {
+    flex-direction: row;
+    height: 30px;
+    flex-shrink: 1;
+}

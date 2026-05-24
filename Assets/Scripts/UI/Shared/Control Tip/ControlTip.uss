@@ -1,0 +1,10 @@
+:root {
+    flex-direction: row;
+}
+
+.control-tip {
+    flex-grow: initial;
+    flex-direction: row;
+    height: 45px;
+    flex-shrink: initial;
+}
